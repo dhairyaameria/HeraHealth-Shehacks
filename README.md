@@ -22,8 +22,8 @@ CODE ZIP FILE : https://drive.google.com/drive/folders/17fxej8-uO4XyBrq_47uKOvsx
 ### Members:
 | Sr No. | Name               | E-mail                       | 
 | -------| -------------------| -----------------------------|
-| 1.     | Shruti Tyagi       | shruti.tyagi@somaiya.edu     | 
-| 2.     | Varshaah Karkala   | varshaah.k@somaiya.edu       | 
-| 3.     | Esha Shelar        | ishashelar14@gmail.com       | 
-| 4.     | Dhairya Ameria     | dhairya.a@somaiya.edu        | 
+| 1.     | Dhairya Ameria     | dhairya.a@somaiya.edu        | 
+| 2.     | Shruti Tyagi       | shruti.tyagi@somaiya.edu     | 
+| 3.     | Varshaah Karkala   | varshaah.k@somaiya.edu       | 
+| 4.     | Esha Shelar        | ishashelar14@gmail.com       | 
 
